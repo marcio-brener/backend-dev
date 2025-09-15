@@ -1,0 +1,7 @@
+C:\ADS\ADS - 2.2025\DWBK\dev-backend-main\26_08_25\rest-api\src\main\java\br\edu\ifsp\bra\rest_api\controller\PostController.java
+C:\ADS\ADS - 2.2025\DWBK\dev-backend-main\26_08_25\rest-api\src\main\java\br\edu\ifsp\bra\rest_api\exception\BadRequest.java
+C:\ADS\ADS - 2.2025\DWBK\dev-backend-main\26_08_25\rest-api\src\main\java\br\edu\ifsp\bra\rest_api\exception\NotFound.java
+C:\ADS\ADS - 2.2025\DWBK\dev-backend-main\26_08_25\rest-api\src\main\java\br\edu\ifsp\bra\rest_api\model\Post.java
+C:\ADS\ADS - 2.2025\DWBK\dev-backend-main\26_08_25\rest-api\src\main\java\br\edu\ifsp\bra\rest_api\repository\PostRepository.java
+C:\ADS\ADS - 2.2025\DWBK\dev-backend-main\26_08_25\rest-api\src\main\java\br\edu\ifsp\bra\rest_api\RestApiApplication.java
+C:\ADS\ADS - 2.2025\DWBK\dev-backend-main\26_08_25\rest-api\src\main\java\br\edu\ifsp\bra\rest_api\service\PostService.java

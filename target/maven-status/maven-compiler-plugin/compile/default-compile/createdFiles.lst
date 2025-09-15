@@ -1,0 +1,6 @@
+br\edu\ifsp\bra\rest_api\exception\BadRequest.class
+br\edu\ifsp\bra\rest_api\RestApiApplication.class
+br\edu\ifsp\bra\rest_api\model\Post.class
+br\edu\ifsp\bra\rest_api\service\PostService.class
+br\edu\ifsp\bra\rest_api\controller\PostController.class
+br\edu\ifsp\bra\rest_api\exception\NotFound.class
